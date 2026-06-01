@@ -1,0 +1,610 @@
+/* ============================================================
+   ABOUT.CSS — Halaman Tentang Saya | Habib Rahman Portfolio
+   Gaya: Vintage-Modern | Beige · Hitam · Coklat · Merah Tua
+   ============================================================ */
+
+/* ---------- RESET & BASE ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --beige:       #f5e6c8;
+  --beige-dark:  #e8d5a8;
+  --cream:       #fdf6e3;
+  --black:       #1a1008;
+  --brown-dark:  #3b2010;
+  --brown-mid:   #6b3a1f;
+  --red-dark:    #8b1a1a;
+  --red-accent:  #c0392b;
+  --gold:        #c9a84c;
+  --text-main:   #2c1a0e;
+  --text-muted:  #6b5040;
+  --shadow-soft: 0 4px 24px rgba(60,20,0,0.13);
+  --shadow-card: 0 8px 32px rgba(60,20,0,0.18);
+  --radius-card: 16px;
+  --font-serif:  'Playfair Display', Georgia, serif;
+  --font-sans:   'Inter', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--cream);
+  color: var(--text-main);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.about-header {
+  background-color: var(--beige);
+  border-bottom: 3px solid var(--brown-dark);
+  padding: 48px 5% 36px;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.header-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  font-weight: 900;
+  color: var(--black);
+  letter-spacing: -1px;
+  line-height: 1.1;
+}
+
+.header-subtitle {
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  color: var(--text-muted);
+  margin-top: 8px;
+  font-style: italic;
+}
+
+.header-spade {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  color: var(--black);
+  opacity: 0.85;
+  flex-shrink: 0;
+  line-height: 1;
+  margin-top: 4px;
+}
+
+/* ============================================================
+   INTRO SECTION
+   ============================================================ */
+.intro-section {
+  background-color: var(--beige);
+  padding: 56px 5% 0;
+}
+
+.intro-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 60px;
+  align-items: center;
+  padding-bottom: 60px;
+}
+
+/* --- Profile Photo --- */
+.profile-ring {
+  width: clamp(220px, 28vw, 320px);
+  height: clamp(220px, 28vw, 320px);
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--brown-dark));
+  padding: 6px;
+  box-shadow: 0 0 0 10px rgba(201,168,76,0.18), var(--shadow-card);
+  margin: 0 auto;
+}
+
+.profile-ring-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 4px solid var(--beige);
+  overflow: hidden;
+  background: var(--brown-dark);
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.profile-ring:hover .profile-img {
+  transform: scale(1.05);
+}
+
+/* --- Bio Text --- */
+.intro-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 16px;
+}
+
+.intro-desc {
+  font-size: clamp(0.88rem, 1.6vw, 1rem);
+  color: var(--text-main);
+  line-height: 1.8;
+  margin-bottom: 32px;
+  max-width: 520px;
+}
+
+/* --- Info List --- */
+.info-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(0.85rem, 1.5vw, 0.97rem);
+}
+
+.info-icon {
+  font-size: 1.3rem;
+  width: 36px;
+  height: 36px;
+  background: var(--brown-dark);
+  color: var(--beige);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(60,20,0,0.2);
+}
+
+.info-label {
+  font-weight: 600;
+  color: var(--text-main);
+  min-width: 72px;
+}
+
+.info-sep {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.info-value {
+  color: var(--text-main);
+}
+
+/* ============================================================
+   TORN PAPER DIVIDER
+   ============================================================ */
+.torn-divider {
+  background-color: var(--black);
+  line-height: 0;
+  margin-top: -2px;
+}
+
+.torn-divider svg {
+  display: block;
+  width: 100%;
+  height: 80px;
+}
+
+/* ============================================================
+   MID SECTION — Journey + Skills
+   ============================================================ */
+.mid-section {
+  background-color: var(--black);
+  padding: 64px 5% 72px;
+}
+
+.mid-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+/* --- Ribbon Title --- */
+.ribbon-title {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--red-accent);
+  color: #fff;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: clamp(0.85rem, 1.8vw, 1.05rem);
+  padding: 10px 24px 10px 20px;
+  border-radius: 4px 0 0 4px;
+  position: relative;
+  margin-bottom: 36px;
+  box-shadow: 4px 4px 0 rgba(0,0,0,0.35);
+  letter-spacing: 0.3px;
+}
+
+.ribbon-tail {
+  position: absolute;
+  right: -18px;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  border-left: 18px solid var(--red-accent);
+}
+
+/* --- Timeline --- */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+  padding-left: 8px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 18px;
+  top: 20px;
+  bottom: 20px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  opacity: 0.4;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  transition: background 0.2s;
+}
+
+.timeline-item:last-child {
+  border-bottom: none;
+}
+
+.timeline-diamond {
+  font-size: 1.4rem;
+  color: var(--gold);
+  flex-shrink: 0;
+  margin-top: 2px;
+  filter: drop-shadow(0 0 6px rgba(201,168,76,0.5));
+}
+
+.timeline-year {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.timeline-desc {
+  font-size: clamp(0.82rem, 1.4vw, 0.93rem);
+  color: rgba(255,255,255,0.65);
+  line-height: 1.7;
+}
+
+/* --- Skills --- */
+.skill-group {
+  margin-bottom: 28px;
+}
+
+.skill-category {
+  font-family: var(--font-sans);
+  font-size: clamp(0.88rem, 1.5vw, 1rem);
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.skill-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.85);
+  border: 1px solid rgba(201,168,76,0.35);
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: clamp(0.75rem, 1.3vw, 0.85rem);
+  font-weight: 500;
+  cursor: default;
+  transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.2s;
+}
+
+.badge:hover {
+  background: var(--gold);
+  color: var(--black);
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+/* ============================================================
+   GOALS SECTION
+   ============================================================ */
+.goals-section {
+  background-color: var(--beige);
+  padding: 72px 5% 80px;
+}
+
+.goals-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Goals Ribbon (centered) --- */
+.goals-ribbon-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 52px;
+}
+
+.goals-ribbon {
+  background-color: var(--red-accent);
+  color: #fff;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  padding: 14px 48px;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(192,57,43,0.35);
+  letter-spacing: 0.4px;
+  text-align: center;
+  position: relative;
+}
+
+.goals-ribbon::before,
+.goals-ribbon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+}
+
+.goals-ribbon::before {
+  left: -18px;
+  border-top: 24px solid transparent;
+  border-bottom: 24px solid transparent;
+  border-right: 18px solid var(--red-accent);
+}
+
+.goals-ribbon::after {
+  right: -18px;
+  border-top: 24px solid transparent;
+  border-bottom: 24px solid transparent;
+  border-left: 18px solid var(--red-accent);
+}
+
+/* --- Goal Cards --- */
+.goals-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.goal-card {
+  background: var(--brown-dark);
+  border-radius: var(--radius-card);
+  padding: 36px 28px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(201,168,76,0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.goal-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--red-accent));
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
+}
+
+.goal-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 48px rgba(60,20,0,0.3);
+}
+
+.goal-card-icon {
+  font-size: 1.8rem;
+  color: var(--gold);
+  filter: drop-shadow(0 0 8px rgba(201,168,76,0.6));
+}
+
+.goal-card-text {
+  font-size: clamp(0.88rem, 1.5vw, 1rem);
+  color: rgba(255,255,255,0.82);
+  line-height: 1.75;
+  font-style: italic;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.about-footer {
+  background-color: var(--black);
+  color: rgba(255,255,255,0.4);
+  text-align: center;
+  padding: 24px 5%;
+  font-size: 0.82rem;
+  letter-spacing: 0.5px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+/* ============================================================
+   RESPONSIVE — TABLET (≤ 1024px)
+   ============================================================ */
+@media (max-width: 1024px) {
+  .intro-inner {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+  }
+
+  .mid-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+
+  .goals-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE — TABLET PORTRAIT (≤ 768px)
+   ============================================================ */
+@media (max-width: 768px) {
+  .intro-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    text-align: center;
+  }
+
+  .intro-left {
+    display: flex;
+    justify-content: center;
+  }
+
+  .intro-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .info-list {
+    align-items: flex-start;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .mid-inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .goals-cards {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .goals-ribbon {
+    font-size: 0.9rem;
+    padding: 12px 36px;
+  }
+
+  .goals-ribbon::before,
+  .goals-ribbon::after {
+    display: none;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE — MOBILE (≤ 480px)
+   ============================================================ */
+@media (max-width: 480px) {
+  .about-header {
+    padding: 36px 5% 28px;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .header-spade {
+    font-size: 2rem;
+  }
+
+  .intro-section {
+    padding: 40px 5% 0;
+  }
+
+  .profile-ring {
+    width: 200px;
+    height: 200px;
+  }
+
+  .mid-section {
+    padding: 48px 5% 56px;
+  }
+
+  .goals-section {
+    padding: 52px 5% 60px;
+  }
+
+  .goal-card {
+    padding: 28px 20px;
+  }
+
+  .ribbon-title {
+    font-size: 0.82rem;
+    padding: 9px 20px 9px 16px;
+  }
+
+  .info-item {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .info-label {
+    min-width: 60px;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE — SMALL MOBILE (≤ 360px)
+   ============================================================ */
+@media (max-width: 360px) {
+  .profile-ring {
+    width: 170px;
+    height: 170px;
+  }
+
+  .goals-cards {
+    gap: 16px;
+  }
+}
